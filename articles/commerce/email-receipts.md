@@ -2,7 +2,7 @@
 title: Send email receipts from Store Commerce
 description: Learn how to send receipt emails from Microsoft Dynamics 365 Commerce Store Commerce when a transaction is tendered at the point of sale (POS).  
 author: ritakimani
-ms.date: 01/14/2026
+ms.date: 04/04/2026
 ms.topic: how-to
 ms.custom: 
   - bap-template
@@ -22,7 +22,10 @@ This article explains how to send receipt emails from Microsoft Dynamics 365 Com
 
 ## Prerequisite
 
-To send email receipts, you must configure a Simple Mail Transfer Protocol (SMTP) server.
+To send email receipts, you must configure an outgoing email provider on the **Email parameters** page in Commerce headquarters. For more information, see [Configure and send email](../fin-ops-core/fin-ops/organization-administration/configure-email.md?toc=/dynamics365/commerce/toc.json).
+
+> [!IMPORTANT]
+> For customers who use Office 365, Microsoft Graph is the recommended email provider. Simple Mail Transfer Protocol (SMTP) connections to Exchange Online are subject to a [per-minute sending limit](/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits#sending-limits) that can cause delays in receipt email delivery for busy stores. Microsoft Graph avoids this limitation. For instructions on how to configure Microsoft Graph, see [Send email with Microsoft Graph](../fin-ops-core/fin-ops/organization-administration/configure-email.md?toc=/dynamics365/commerce/toc.json#send-email-with-microsoft-graph).
 
 ## Set up email receipts
 
