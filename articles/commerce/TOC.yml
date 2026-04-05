@@ -1732,7 +1732,7 @@
           href: localizations/france/emea-fra-fi-deployment.md
         - name: Fiscal archive and data integrity verification
           href: localizations/france/emea-fra-fiscal-archive.md
-        - name: Migrate from legacy functionality for France
+        - name: Migrate from legacy functionality for France (deprecated)
           href: localizations/france/emea-fra-fi-migration.md
         - name: Deployment guidelines for cash registers (legacy)
           href: localizations/france/emea-fra-deployment.md
@@ -1778,7 +1778,7 @@
           href: localizations/dev-itpro/emea-nor-loc-deployment-guidelines.md
       - name: Saudi Arabia
         items:
-        - name: Generate QR codes and print them on receipts for Saudi Arabia
+        - name: Generate QR codes and print them on receipts for Saudi Arabia (deprecated)
           href: localizations/mea/emea-sau-qr-code.md
         - name: Generate and submit simplified electronic invoices for Saudi Arabia
           href: localizations/mea/emea-sau-simplified-e-invoices.md
