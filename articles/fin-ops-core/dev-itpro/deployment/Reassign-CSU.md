@@ -4,7 +4,7 @@ description: Learn how to migrate a Microsoft Dynamics 365 Commerce channel to a
 author: josaw
 ms.author: josaw
 ms.topic: upgrade-and-migration-article
-ms.date: 04/02/2026
+ms.date: 04/04/2026
 ms.reviewer: johnmichalak
 ms.custom: 
   - bap-template
@@ -24,6 +24,9 @@ This article describes best practices that will help you minimize business disru
 
 > [!NOTE]
 > If you migrate channels between CSUs, temporary sales data that was used for journal records and point of sale (POS) reports before the migration will no longer be available at the POS after migration. After the migration is completed, journals and channel reports will be started afresh by using new data.
+
+> [!IMPORTANT]
+> Don't migrate channels if you have a Commerce globalization solution (fiscal integration) installed on the CSU. Globalization solutions maintain sequential numbering and sequential signature data in the channel database. This data is scoped to the channel, store, and terminal, and is not transferred when you migrate channels to a different CSU. Migrating channels with a globalization solution installed can result in broken sequential numbering and broken signature chains, which can cause fiscal compliance violations. If you must migrate channels that use a globalization solution, contact Microsoft Support for assistance before you proceed.
 
 In the following procedures, the terms *origin* and *destination* are used to distinguish the CSUs and corresponding channel databases that are involved in the migration.
 
