@@ -3,7 +3,7 @@ title: Generate and submit simplified electronic invoices for Saudi Arabia
 description: Learn about the functionality and setup of simplified electronic invoices that are available for Saudi Arabia in Microsoft Dynamics 365 Commerce.
 author: ilikond
 ms.author: ikondratenko
-ms.date: 02/27/2026
+ms.date: 04/04/2026
 ms.topic: how-to
 ms.reviewer: v-griffinc
 ms.search.region: Saudi Arabia
@@ -59,6 +59,9 @@ To use the Commerce functionality that's specific to Saudi Arabia, complete the 
 
 - Set the **Country/region** field to **SAU** (Saudi Arabia) in the primary address of the legal entity.
 - Set the **ISO code** field to **SA** (Saudi Arabia) in the POS functionality profile of every store that's located in Saudi Arabia.
+
+> [!IMPORTANT]
+> Simplified e-invoices for Saudi Arabia don't support transactions that contain both sale and return lines. Sales and returns must be processed as separate transactions. To enforce this restriction in POS, go to **Retail and Commerce \> Channel setup \> POS setup \> POS profiles \> Functionality profiles**, select the functionality profile that's linked to the store, and in the **Terminal** section, set the **Prohibit mixing sales and returns in one receipt** option to **Yes**.
 
 Specify the following settings for Saudi Arabia. Run appropriate distribution jobs after you complete the setup.
 
